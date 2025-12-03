@@ -24,11 +24,11 @@ class CustomerEmail extends Mailable
     {
 
         return $this->to('info@domain.com')
-            ->setAddress($this->data['email'])
-            ->replyTo($this->data['email'], $this->data['username']) // Set the "Reply-To" field to the user's email
+            ->setAddress()
+            ->replyTo() // Set the "Reply-To" field to the user's email
             ->subject('New Contact Us Message')
-            ->view('emails.customer_email')
-            ->with($this->data);
+            ->view('')
+            ->with();
     }
 
 
